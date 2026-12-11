@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Fork notice (`robust-detection-baselines`, branch `boundary-iou-api`):** Based on upstream `faster_coco_eval` (`02c5665`).
+> - Adds Boundary-IoU evaluation support (`boundary` IoU type and `boundary_utils`).
+> - Defaults missing `iscrowd` annotation keys to `0`.
+
+---
+
 # Faster-COCO-Eval
 
 [![PyPI](https://img.shields.io/pypi/v/faster-coco-eval)](https://pypi.org/project/faster-coco-eval)
